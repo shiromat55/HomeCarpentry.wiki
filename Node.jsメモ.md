@@ -6,3 +6,9 @@
 
 * **xml2js**<br>
 XMLデータをJavaScriptオブジェクトに変換することができる。
+
+* **officegen**<br>
+Excelの読み書きができる。
+
+* **PDFKit**<br>
+PDFの書き出しが可能。
