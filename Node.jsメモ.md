@@ -12,3 +12,7 @@ Excelの読み書きができる。
 
 * **PDFKit**<br>
 PDFの書き出しが可能。
+
+* **DB接続関連**<br>
+ * **sqlite3**<br>
+組み込みデータベースの【SQLite】用。
