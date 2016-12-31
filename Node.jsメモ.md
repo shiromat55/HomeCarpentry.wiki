@@ -11,8 +11,7 @@ XMLデータをJavaScriptオブジェクトに変換することができる。
 Excelの読み書きができる。
 
 * **PDFKit**<br>
-PDFの書き出しが可能。<br>
-詳しい情報はこちらを参照。
+PDFの書き出しが可能。詳しい情報は[こちら](http://pdfkit.org)を参照。
 
 * **DB接続関連**<br>
  * **sqlite3**<br>
