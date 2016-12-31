@@ -8,7 +8,7 @@
 XMLデータをJavaScriptオブジェクトに変換することができる。
 
 * **officegen**<br>
-Excelの読み書きができる。
+Excelの読み書きができる。あまり凝ったことはできない。
 
 * **PDFKit**<br>
 PDFの書き出しが可能。詳しい情報は[こちら](http://pdfkit.org)を参照。
