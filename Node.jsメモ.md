@@ -15,4 +15,7 @@ PDFの書き出しが可能。詳しい情報は[こちら](http://pdfkit.org)�
 
 * **DB接続関連**<br>
  * **sqlite3**<br>
-組み込みデータベースの【SQLite】用。
+組み込みデータベースの【SQLite】用。<br>
+
+* **形態素解析**<br>
+ * **Node.jsのモジュールではないが、[MeCab](http://taku910.github.io/mecab/)**
