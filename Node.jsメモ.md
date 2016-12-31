@@ -18,4 +18,5 @@ PDFの書き出しが可能。詳しい情報は[こちら](http://pdfkit.org)�
 組み込みデータベースの【SQLite】用。<br>
 
 * **形態素解析**<br>
- * **Node.jsのモジュールではないが、[MeCab](http://taku910.github.io/mecab/)**
+ * **[MeCab](http://taku910.github.io/mecab/)**<br>
+Node.jsのモジュールではない。<br>
