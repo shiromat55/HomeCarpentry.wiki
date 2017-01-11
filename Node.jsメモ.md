@@ -20,3 +20,6 @@ PDFの書き出しが可能。詳しい情報は[こちら](http://pdfkit.org)�
 * **形態素解析**<br>
  * **[MeCab](http://taku910.github.io/mecab/)**<br>
 Node.jsのモジュールではない。<br>
+
+* **node-svm**
+ * インストールできず、困ってる。⇒　試す(http://overmorrow.hatenablog.com/entry/2015/11/27/235935)
