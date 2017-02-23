@@ -15,7 +15,8 @@ Windows10 Pro(64bit)以上の場合は、[Docker Platform](https://www.docker.co
 
 * **Python + Anacondaのダウンロード／インストール**<br>
 [こちら](https://www.continuum.io/blog/developer-blog/anaconda-and-docker-better-together-reproducible-data-science)の「Using Anaconda Images with Docker」を参考にした。<br>
-以下、miniconda3がなんとなく嫌だったので、anaconda3の場合のコマンド。
+以下、miniconda3がなんとなく嫌だったので、anaconda3の場合のコマンド。<br>
+※Docker Quickstart Terminal上で入力するコマンド。
  * `$ docker pull continuumio/anaconda3`
  * `$ docker run -i -t continuumio/anaconda3 /bin/bash`
  * `$ python3 -c "print(10*20)"`
