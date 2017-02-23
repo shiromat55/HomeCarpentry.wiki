@@ -11,7 +11,15 @@ Windows10 Pro(64bit)以上の場合は、[Docker Platform](https://www.docker.co
 
  * **Docker Quickstart Terminalを起動し、動作確認する。**<br>
    ターミナルに、下記コマンドを入力し、実行。「Hello from Docker.」とメッセージが表示されればOK。<br>
-   **$ docker run hello-world**
+   `$ docker run hello-world`
 
-* **Python + Anacondaのダウンロード／インストール**
- * [こちら](https://www.continuum.io/blog/developer-blog/anaconda-and-docker-better-together-reproducible-data-science)の「Using Anaconda Images with Docker」を参照。
+* **Python + Anacondaのダウンロード／インストール**<br>
+[こちら](https://www.continuum.io/blog/developer-blog/anaconda-and-docker-better-together-reproducible-data-science)の「Using Anaconda Images with Docker」を参考にした。<br>
+以下、miniconda3がなんとなく嫌だったので、anaconda3の場合のコマンド。
+ * `$ docker pull continuumio/anaconda3`
+ * `$ docker run -i -t continuumio/anaconda3 /bin/bash`
+ * `$ python3 -c "print(10*20)"`
+ * `$ exit`
+ * `$ docker ps -a`
+ * `$ docker commit コンテナID リポジトリ名:タグ名`
+ * `$ docker images`
