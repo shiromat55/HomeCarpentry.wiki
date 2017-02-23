@@ -23,3 +23,4 @@ Windows10 Pro(64bit)以上の場合は、[Docker Platform](https://www.docker.co
  * `$ docker ps -a`
  * `$ docker commit コンテナID リポジトリ名:タグ名`
  * `$ docker images`
+ * `$ docker run -i -t リポジトリ名:タグ名 /bin/bash`
