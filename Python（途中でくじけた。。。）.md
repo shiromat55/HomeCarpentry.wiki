@@ -31,7 +31,7 @@ Windows10 Pro(64bit)以上の場合は、[Docker Platform](https://www.docker.co
  * **コンテナにアタッチ**<br>
    `$ docker attach [CONTAINER ID]`
  * **アタッチしたコンテナで動作しているOSのバージョンを確認してみる。**<br>
-   '# cat /etc/debian_version'
+   `# cat /etc/debian_version`
  * **アタッチしたコンテナでpythonを実行してみる。**<br>
    `# python3 -c "print(10*20)"`
  * **コンテナを終了する。**<br>
