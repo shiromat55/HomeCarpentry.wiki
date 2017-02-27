@@ -40,3 +40,7 @@ Windows10 Pro(64bit)以上の場合は、[Docker Platform](https://www.docker.co
    `apt-get install task-cinnamon-desktop`
  * **コンテナを終了する。**<br>
    `# exit`
+
+* **トラブルシューティング**
+ * 再起動しないのだが。。。
+   [こちら](https://www.manabii.info/2015/05/solved-cannot-reboot-debian-jessie.html)がヒントになる？
