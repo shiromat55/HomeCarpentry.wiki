@@ -16,12 +16,21 @@ Windows10 Pro(64bit)以上の場合は、[Docker Platform](https://www.docker.co
 * **Python + Anacondaのダウンロード／インストール**<br>
 [こちら](https://www.continuum.io/blog/developer-blog/anaconda-and-docker-better-together-reproducible-data-science)の「Using Anaconda Images with Docker」を参考にした。<br>
 以下、miniconda3がなんとなく嫌だったので、anaconda3の場合のコマンド。<br>
-※Docker Quickstart Terminal上で入力するコマンド。
- * `$ docker pull continuumio/anaconda3`
- * `$ docker run -i -t continuumio/anaconda3 /bin/bash`
- * `$ python3 -c "print(10*20)"`
- * `$ exit`
- * `$ docker ps -a`
- * `$ docker commit コンテナID リポジトリ名:タグ名`
- * `$ docker images`
- * `$ docker run -i -t リポジトリ名:タグ名 /bin/bash`
+※「Docker Quickstart Terminal」上で入力するコマンド。<br>
+
+ * **イメージファイルのダウンロード**<br>
+   `$ docker pull continuumio/anaconda3`
+ * **イメージの実行**<br>
+   （runは実は、作成／実行の意味らしい。。。つまり、最初の手順のpullは割愛しても良さそう。。。)<br>
+   `$ docker run -i -t continuumio/anaconda3 /bin/bash`
+ * **コンテナから一時的に抜ける。**<br>
+   `[Ctrl] + [p]キー` 続けて `[Ctrl] + [q]キー` を押下。
+ * **稼働コンテナの一覧を表示してみる。**<br>
+   ※-aオプションは、起動中、停止中も含めて全てのコンテナを表示する。次手順で再度コンテナにアクセスするため、出力結果にあるCONTAINER IDを控えておく。<br>
+   `$ docker ps -a`
+ * **コンテナにアタッチ**<br>
+   `$ docker attach [CONTAINER ID]`
+ * **pythonを実行してみる。**<br>
+   `$ python3 -c "print(10*20)"`
+ * **コンテナを終了する。**<br>
+   `$ exit`
