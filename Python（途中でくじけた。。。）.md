@@ -26,7 +26,7 @@ Windows10 Pro(64bit)以上の場合は、[Docker Platform](https://www.docker.co
  * **コンテナから一時的に抜ける。**<br>
    `[Ctrl] + [p]キー` 続けて `[Ctrl] + [q]キー` を押下。
  * **稼働コンテナの一覧を表示してみる。**<br>
-   ※-aオプションは、起動中、停止中も含めて全てのコンテナを表示する。次手順で再度コンテナにアクセスするため、出力結果にあるCONTAINER IDを控えておく。<br>
+   ※-aオプションは、起動中、停止中も含めて全てのコンテナを表示する。次手順で起動中コンテナにアタッチするため、出力結果にあるCONTAINER IDを控えておく。<br>
    `$ docker ps -a`
  * **コンテナにアタッチ**<br>
    `$ docker attach [CONTAINER ID]`
