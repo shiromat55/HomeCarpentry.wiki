@@ -21,7 +21,7 @@ Windows10 Pro(64bit)以上の場合は、[Docker Platform](https://www.docker.co
  * **イメージファイルのダウンロード**<br>
    `$ docker pull continuumio/anaconda3`
  * **イメージの実行**<br>
-   （runは実は、作成／実行の意味らしい。。。つまり、最初の手順のpullは割愛しても良さそう。。。)<br>
+   （runは実は、作成／実行の意味らしい。。。イメージがなければダウンロードし、あればそのまま起動。つまり、最初の手順のpullは割愛しても良い。)<br>
    `$ docker run -i -t continuumio/anaconda3 /bin/bash`
  * **コンテナから一時的に抜ける。**<br>
    `[Ctrl] + [p]キー` 続けて `[Ctrl] + [q]キー` を押下。
