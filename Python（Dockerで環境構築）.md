@@ -1,4 +1,4 @@
-## 環境構築（Dockerで環境構築）
+## Python（Dockerで環境構築）
 
 興味本位でDocker使ってみた。<br>
 Windows10 Pro(64bit)以上の場合は、[Docker Platform](https://www.docker.com/products/docker)で環境構築が可能な模様。<br>
