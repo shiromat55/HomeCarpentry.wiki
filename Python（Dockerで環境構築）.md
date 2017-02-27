@@ -35,7 +35,7 @@ Windows10 Pro(64bit)以上の場合は、[Docker Platform](https://www.docker.co
  * **アタッチしたコンテナでpythonを実行してみる。**<br>
    `# python3 -c "print(10*20)"`
  * **GUIを入れてみる。**<br>
-   [こちら](https://sites.google.com/site/desktopdebian/type)で好きなのを選ぶ。<br>
+   [こちら](https://sites.google.com/site/desktopdebian/type)から好きなのを選ぶ。<br>
    以下、上記ページから自分のセンスで選んだやつ。<br>
    `apt-get install task-cinnamon-desktop`
  * **コンテナを終了する。**<br>
