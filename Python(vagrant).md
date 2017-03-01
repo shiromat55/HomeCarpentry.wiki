@@ -3,7 +3,7 @@
    参考にした手順は、[こちら](http://qiita.com/mhagita/items/8f339106c3b48eb098ca)を参照。
 
  * **Anacondaインストール**<br>
-   HOGE、FUGA！！
+   http://pythondatascience.plavox.info/python%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB/anaconda-ubuntu-linux/
 
 * **その他**<br>
  * **BOXES**<br>
