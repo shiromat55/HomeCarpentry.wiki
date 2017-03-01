@@ -44,3 +44,46 @@ Windows10 Pro(64bit)以上の場合は、[Docker Platform](https://www.docker.co
 * **トラブルシューティング**
  * 再起動しないのだが。。。
    [こちら](https://www.manabii.info/2015/05/solved-cannot-reboot-debian-jessie.html)がヒントになる？
+
+----
+
+未整理。。。。。
+
+
+
+
+■docker run オプション
+	
+	●--name：コンテナ名を指定するオプション
+		
+		例) $ docker run --name shiromat55/debian8.5_python3.5_desktop:1.0
+		
+	●-p：ホストとコンテナのポートマッピング
+		
+		例）$ -p 3389:3389
+		
+	
+	★リモートデスクトッププロトコルをインストール(Xfce)
+		
+		■参考
+			http://qiita.com/oniipon/items/4fe3ba65d64d6eed231c
+			https://www.hiroom2.com/2015/06/13/xrdp%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E6%96%B9%E6%B3%95/
+			https://www.hiroom2.com/2015/06/01/xfce%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E6%96%B9%E6%B3%95/#sec-2
+		apt-get --purge remove -y `dpkg --get-selections | grep gnome | cut -f 1`
+		apt-get -f install -y
+		apt-get --purge remove -y `dpkg --get-selections | grep deinstall | cut -f 1`
+		apt-get -f install -y
+		apt-get install -y xfce4 xfce4-goodies lightdm
+		apt-get install -y sudo network-manager
+		systemctl enable lightdm.service
+		
+	★Xfceへ接続
+		
+		echo "xfce4-session" > ~/.xsession
+		
+		apt-get --purge remove xscreensaver
+		
+	★ポート転送して起動
+		
+		
+		docker run --name debian_python -p 3389:3389 -it shiromat55/debian8.5_python3.5_desktop:1.0 /bin/bash
